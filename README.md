@@ -3,9 +3,9 @@
 **Computer vision · Robotics · Backend engineering**<br>
 Ho Chi Minh City, Vietnam
 
-I'm an AI undergraduate at **University of Technology Sydney (UTS)**, a **Computer Vision & Robotics research assistant at IVS**, and **co-founder of Odylytics**.
+I'm an AI undergraduate at **University of Technology Sydney (UTS)**, a **Computer Vision & Robotics research assistant at IVS**, and **co-founder of Odylytics**, a student startup building research-grounded products. I'm also Class President and an MC for the ISC Club, hosting international student delegations.
 
-[LinkedIn](https://www.linkedin.com/in/tuannghia2457/) · [Odylytics](https://odylytics.com/) · [LeetCode](https://leetcode.com/u/ZCODgO0oKn/)
+[Portfolio](https://tuannghia.odylytics.com/) · [LinkedIn](https://www.linkedin.com/in/tuannghia2457/) · [Odylytics](https://odylytics.com/) · [LeetCode](https://leetcode.com/u/ZCODgO0oKn/)
 
 ## What I want to build
 
@@ -55,6 +55,32 @@ An AI-powered productivity companion designed to **support neurodivergent indivi
 
 ---
 
+### 📦 Movago — Freight Charge Auditing
+
+> **Co-Founder**<br>
+> Logistics · Cost verification · AI for business
+
+Checks each freight charge against shipment records and approved rate tables **before payment**.
+
+**🏆 1st Prize — Hackathon: AI for Business Innovation, K-Tech College 2026**
+
+**[🌐 Website](https://movago.odylytics.com/)**
+
+---
+
+### 🛡️ Innate — Behavioural Risk Scoring for E-Wallets
+
+> **Co-Founder**<br>
+> Fraud detection · Behavioural analytics
+
+Scores behavioural risk in e-wallet sessions and flags strangers or malware **even when the PIN is entered correctly**.
+
+**🥈 2nd Prize — MoMo TechContest 2026**
+
+**[🌐 Website](https://innate.odylytics.com/)**
+
+---
+
 ### 🚁 GNSS-Denied UAV Localization
 
 > **Computer Vision & Robotics Research Contributor**<br>
@@ -82,6 +108,8 @@ A vision-based localization system designed to **estimate UAV positions in fores
 ## Research & recognition
 
 - **CTMIA 2026** — Presented research on pothole surface reconstruction.
+- **K-Tech College 2026** — 1st Prize, Hackathon: AI for Business Innovation (Movago).
+- **MoMo TechContest 2026** — 2nd Prize (Innate).
 - **EPICS Season 8** — 1st Place with AquaGuard (2026).
 - **Bach Khoa Innovation** — First Runner-Up with AquaGuard (2026).
 - **InnoStars & Leave a Nest** — Finalist with AquaGuard (2026).
