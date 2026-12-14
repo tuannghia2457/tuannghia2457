@@ -64,7 +64,7 @@ Checks each freight charge against shipment records and approved rate tables **b
 
 **🏆 1st Prize — Hackathon: AI for Business Innovation, K-Tech College 2026**
 
-**[🌐 Website](https://movago.odylytics.com/)**
+**[🌐 Website](https://movago.odylytics.com/)** &nbsp; · &nbsp; [Source code](https://github.com/Odylytics/Movago_Odylytics)
 
 ---
 
@@ -77,7 +77,7 @@ Scores behavioural risk in e-wallet sessions and flags strangers or malware **ev
 
 **🥈 2nd Prize — MoMo TechContest 2026**
 
-**[🌐 Website](https://innate.odylytics.com/)**
+**[🌐 Website](https://innate.odylytics.com/)** &nbsp; · &nbsp; [Source code](https://github.com/Odylytics/Innate_Odylytics)
 
 ---
 
